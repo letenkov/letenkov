@@ -1,4 +1,3 @@
-
 [![Русская версия](https://img.shields.io/badge/lang-Русский-blue)](./README.ru.md)
 [![English version](https://img.shields.io/badge/lang-English-blue)](./README.md)
 
@@ -6,202 +5,39 @@
 
 **AI Product Builder · Forward Deployed Engineer · Platform Architect**
 
-27 years of professional experience in IT and telecommunications.
+I've been on GitHub almost as long as there's been a GitHub. By now I've said this often enough that I might as well put it here in writing.
 
-I design, build, and deploy AI-powered products, enterprise data platforms, and distributed systems.
+**If the code isn't on GitHub, it doesn't exist as far as I'm concerned.**
 
-My approach combines hands-on software engineering, architectural expertise, technical leadership, and a deep understanding of enterprise infrastructure.
+If somebody says to me, “We really ought to use this on our next project,” the first thing I want to know is where I can get hold of the source. And if we're about to build a large system around it, I'd rather like to be able to fix the odd bug in it myself. That's what got me into open source in the first place.
 
-I help businesses turn complex problems into practical, reliable, and maintainable technology solutions.
+It's been 27 years now since I got into IT and telecom. Some of that time I spent working on communications networks and infrastructure, some of it on government IT systems. I've designed data platforms for large companies and led development teams. I still write code, by the way. These days it's mostly Java, usually with Spring.
 
-## What I Build
+## A few things I've been working on
 
-- AI-powered products and business applications
-- AI agents and multi-agent systems
-- MCP servers and AI integrations
-- Enterprise automation solutions
-- Corporate knowledge and RAG systems
-- Data and analytics platforms
-- Cloud-native applications and infrastructure
-- Internal developer platforms
+Most of my work with language models these days involves getting AI agents to talk to the systems people already have at work.
 
-## Business Value
+If you happen to post on Threads, as I do, try [Threads MCP](https://github.com/letenkov/threads-mcp-spring-ai). Once you've [set it up](https://letenkov.github.io/threads-mcp-spring-ai/en/), you can ask Codex who's mentioned you on Threads, which posts of yours people have shared, and so on. You can reply from there as well. I've made sure it asks you before it sends each reply.
 
-I work at the intersection of business, software engineering, and artificial intelligence.
+I keep the instructions I use for development with Codex in [AI Engineering Skills](https://github.com/letenkov/ai-engineering-skills).
 
-I help organizations:
+Then there are two experiments.
 
-- Identify economically viable AI use cases
-- Validate business and technical hypotheses
-- Build prototypes and MVPs
-- Automate repetitive business processes
-- Integrate AI into existing enterprise systems
-- Reduce operational complexity and costs
-- Deploy and operate production-ready solutions
+* [AI Revenue Recovery](https://github.com/letenkov/ai-revenue-recovery-starter) — Did we invoice the customer for the work we did? Does the invoice agree with the contract? There's a demo with sample data in the repo.
+* [AI Decision Memory](https://github.com/letenkov/ai-decision-memory-starter) — A notebook for management decisions. What interests me here is being able to go back to a decision long after the event and work out what we had in mind when we made it.
 
-**From business problem to working product.**
+## Tools I use
 
-Business Problem → Discovery → Architecture → Prototype → MVP → Deployment → Measurable Results
+- **AI Engineering** — Spring AI · MCP · LLM · RAG · AI Agents · Ollama
+- **Software Engineering** — Java · Spring Boot · Python · Go · SQL · REST APIs
+- **Data and Distributed Systems** — Kafka · Debezium · Trino · Spark · Airflow · Iceberg · Polaris · S3 · MinIO
+- **Platforms and Infrastructure** — Kubernetes · Docker · Terraform · Ansible · Helm · GitLab CI/CD · Argo CD · GitOps
+- **Identity and Security** — Keycloak · Active Directory · OAuth2/OIDC · RBAC · ABAC · OPA · Vault
+- **Observability** — Prometheus · Grafana · Loki · Mimir · OpenTelemetry
 
-## Engineering Expertise
+## Get in touch
 
-### AI Engineering
-
-- AI agents and agentic workflows
-- Multi-agent architectures
-- Model Context Protocol (MCP)
-- Retrieval-Augmented Generation (RAG)
-- LLM integration and orchestration
-- AI-assisted software engineering
-- AI evaluation and observability
-- Enterprise AI integration
-
-### Software Engineering
-
-- Java and Spring ecosystem
-- API design and integration
-- Distributed systems architecture
-- Event-driven architectures
-- Modular and maintainable applications
-- Automated testing and delivery
-
-### Platform Engineering
-
-- Internal developer platforms
-- Self-service infrastructure
-- Infrastructure as Code
-- CI/CD and GitOps
-- Kubernetes-based platforms
-- Cloud-native architectures
-- Reproducible environments and operations
-
-### Data Engineering
-
-- Event-driven and streaming architectures
-- Data ingestion and processing
-- Distributed query engines
-- Lakehouse architectures
-- S3-compatible storage
-- Analytics and AI infrastructure
-- Data access and governance
-
-### Security and Reliability
-
-- Identity and access management
-- OAuth2, OIDC, and enterprise directory integration
-- RBAC and ABAC
-- Policy as Code
-- Fine-grained authorization
-- Secrets management
-- Observability and production readiness
-- Operational automation
-- Scalability and resilience
-
-## Technologies
-
-**AI Engineering**
-
-Spring AI · MCP · LLM · RAG · AI Agents · Ollama
-
-**Software Engineering**
-
-Java · Spring Boot · Python · Go · SQL · REST APIs
-
-**Data and Distributed Systems**
-
-Kafka · Debezium · Trino · Spark · Airflow · Iceberg · Polaris · S3 · MinIO
-
-**Platforms and Infrastructure**
-
-Kubernetes · Docker · Terraform · Ansible · Helm · GitLab CI/CD · Argo CD · GitOps
-
-**Identity and Security**
-
-Keycloak · Active Directory · OAuth2/OIDC · RBAC · ABAC · OPA · Vault
-
-**Observability**
-
-Prometheus · Grafana · Loki · Mimir · OpenTelemetry
-
-## Selected Open Source Projects
-
-### Threads MCP
-
-An open-source MCP server connecting AI assistants to the official Meta Threads API.
-
-Built with Java 21, Spring Boot, and Spring AI.
-
-[Repository](https://github.com/letenkov/threads-mcp-spring-ai) · [Documentation](https://letenkov.github.io/threads-mcp-spring-ai/)
-
-### AI Engineering Skills
-
-Reusable engineering skills and practices for AI-assisted software development.
-
-[Repository](https://github.com/letenkov/ai-engineering-skills)
-
-### AI Revenue Recovery
-
-An experimental AI-powered approach to identifying revenue recovery opportunities.
-
-[Repository](https://github.com/letenkov/ai-revenue-recovery-starter)
-
-### AI Decision Memory
-
-An experimental approach to capturing, preserving, and retrieving organizational decisions and knowledge.
-
-[Repository](https://github.com/letenkov/ai-decision-memory-starter)
-
-## Professional Background
-
-My professional experience spans 27 years across IT and telecommunications, including:
-
-- Enterprise architecture and engineering
-- Corporate data platforms
-- Government information systems
-- Infrastructure and telecommunications
-- Technical leadership
-- Engineering team management
-- IT project management
-
-I combine enterprise engineering experience with modern AI product development.
-
-## Open Source Philosophy
-
-I have been on GitHub since its early days.
-
-Open-source philosophy has shaped my professional approach for many years. I have built large enterprise solutions using open-source technologies, valuing transparency, flexibility, and technological independence.
-
-For me, open source is not simply about free software. It is a culture of openness, freedom of choice, collaboration, and responsibility to the engineering community.
-
-My personal principle:
-
-**If the code is not on GitHub, it does not exist for me.**
-
-## Engineering Principles
-
-- Business value before technology
-- Evidence before assumptions
-- Architecture validated through implementation
-- Framework-first design
-- Open standards and interoperability
-- Security and reliability by design
-- Simplicity over unnecessary complexity
-- Reproducibility and maintainability
-- Human control over critical AI actions
-- Long-term thinking
-
-I consider architecture a continuous process of making, implementing, and validating technical decisions.
-
-## Open to Opportunities
-
-- AI product development
-- Forward Deployed Engineering
-- Enterprise AI implementation
-- Technology consulting
-- Platform and solution architecture
-- Technical leadership
-- Commercial projects and long-term collaboration
-- Open-source collaboration
+Email me or drop me a line on Telegram about software development, AI integration, platform architecture or technical leadership. I'm open to long-term commercial projects too. For questions about the code, I'd suggest asking in the relevant repo.
 
 ## Contact
 
